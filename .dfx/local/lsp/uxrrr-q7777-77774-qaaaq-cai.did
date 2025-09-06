@@ -1,0 +1,5 @@
+service : {
+  getMessage : () -> (text) query;
+  setMessage : (text) -> ();
+  validateMessage : () -> (text) query;
+}
